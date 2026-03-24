@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For premium page transitions and smooth hover animations"
+  "react-hook-form": "For robust form state management in checkout and login"
+  "@hookform/resolvers": "For Zod validation integration with react-hook-form"
+  "zod": "For strict schema validation on forms"
+
+images:
+  - path: "artifacts/ssj-foods/public/images/logo.png"
+    description: "A premium, minimalist brand logo for an Indian food company called 'SSJ Foods'. Uses warm orange and deep brown tones. Transparent background."
+    aspect_ratio: "1:1"
+  - path: "artifacts/ssj-foods/public/images/pattern-bg.png"
+    description: "A subtle, elegant seamless background pattern featuring abstract traditional Indian mandalas and spices in very light cream and beige tones. Low opacity, watermark style."
+    aspect_ratio: "16:9"
+
+notes:
+  - "Assuming React Query hooks are exported from @workspace/api-client-react"
+  - "Cart state is maintained entirely on the client side using React Context and localStorage"
+  - "The app uses framer-motion for premium interactive feel"

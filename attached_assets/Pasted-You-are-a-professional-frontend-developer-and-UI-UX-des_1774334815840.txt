@@ -1,0 +1,168 @@
+You are a professional frontend developer and UI/UX designer.
+
+I want to build a complete responsive e-commerce website for a food brand called "SSJ Foods" using HTML, CSS, and JavaScript (no frameworks).
+
+The website must look premium, modern, and visually attractive like a real online food brand.
+
+---
+
+### 1. WEBSITE OVERVIEW
+
+This is a food e-commerce website that sells:
+
+* Laddu
+* Khakhara
+* Ghee
+* Healthy Snacks
+
+---
+
+### 2. IMPORTANT DESIGN REQUIREMENT (PREMIUM LOOK)
+
+* Use high-quality premium food images (Indian sweets, laddu, snacks, ghee)
+* Use royalty-free sources like:
+
+  * Unsplash
+  * Pexels
+* Images must look professional (not blurry or low quality)
+
+Examples of image types to use:
+
+* Laddu close-up (premium look)
+* Indian sweets packaging
+* Healthy snacks display
+* Food lifestyle images (serving, gifting)
+
+---
+
+### 3. REQUIRED PAGES
+
+Create:
+
+* index.html (Home)
+* products.html
+* product.html
+* cart.html
+* checkout.html
+* login.html
+
+---
+
+### 4. HOME PAGE DESIGN
+
+Include:
+
+* Navbar with logo + cart icon
+* Hero banner with premium laddu image + tagline
+* Categories section (with images)
+* Featured products (with premium product images)
+* “Best Seller” section
+* Testimonials
+* Footer
+
+---
+
+### 5. PRODUCTS PAGE
+
+* Grid layout with premium images
+* Product cards must include:
+
+  * Image (high quality)
+  * Name
+  * Price
+  * Rating stars
+  * Add to Cart button
+* Add hover effect (zoom or shadow)
+
+---
+
+### 6. PRODUCT DETAILS PAGE
+
+* Large high-quality product image
+* Product info:
+
+  * Name
+  * Price
+  * Description
+  * Ingredients
+  * Weight options
+* Add to Cart button
+
+---
+
+### 7. CART FUNCTIONALITY (JAVASCRIPT)
+
+* Add/remove items
+* Update quantity
+* Calculate total price
+* Store cart in localStorage
+
+---
+
+### 8. CHECKOUT PAGE
+
+* Form (Name, Address, Phone)
+* Order summary
+* Place Order button
+
+---
+
+### 9. UI/UX REQUIREMENTS
+
+* Use modern fonts (Google Fonts)
+* Use warm food colors:
+
+  * Orange (#ff7a00)
+  * Cream (#fff5e6)
+  * Brown (#5c3d2e)
+* Add:
+
+  * Smooth hover animations
+  * Button effects
+  * Card shadows
+* Fully responsive
+
+---
+
+### 10. JAVASCRIPT FEATURES
+
+* Dynamic product rendering using JS array
+* Cart counter in navbar
+* Search functionality (basic)
+
+---
+
+### 11. FILE STRUCTURE
+
+/ssj-foods
+├── index.html
+├── products.html
+├── product.html
+├── cart.html
+├── checkout.html
+├── login.html
+├── css/style.css
+├── js/script.js
+├── images/
+
+---
+
+### 12. EXTRA PREMIUM FEATURES
+
+* “Best Seller” badge on products
+* “Out of Stock” label
+* Smooth scrolling
+* Image hover zoom effect
+* Clean spacing and layout like real e-commerce sites
+
+---
+
+### IMPORTANT:
+
+* Use real image URLs (Unsplash/Pexels)
+* Do not use placeholders
+* Make the design look like a real brand website
+* Keep code clean and well-commented
+* Ensure everything works in browser
+
+---
